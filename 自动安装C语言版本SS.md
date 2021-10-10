@@ -1,6 +1,8 @@
 > 本脚本采用的是[C语言版本](https://github.com/shadowsocks/shadowsocks-libev)，不支持**AEAD加密方式**。
 > 脚本支持大多数Linux系统发行版：CentOS/Ubuntu/Debian/Manjaro/ArchLinux等。
-> 注意：脚本内部没做发行版的版本号判断，因此尽量选择比较新的发行版，比如CentOS8/Ubuntu20.04等，这些系统镜像大部分VPS都有的。
+
+- 适用Linux系统： 大多数Linux系统发行版：CentOS/Ubuntu/Debian/Manjaro/ArchLinux等。
+- 系统版本要求： 尽量选择比较新的发行版，比如CentOS8/Ubuntu20.04等，这些系统镜像大部分VPS都有的。脚本内部没做发行版的版本号判断。
 
 脚本短地址： [https://git.io/install_ss_src.sh](https://git.io/install_ss_src.sh)
 脚本的使用介绍如下：
