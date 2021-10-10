@@ -22,6 +22,15 @@ Usage:
     ssctl list                          # 查看SS服务名称列表信息
 ```
 
+### 第一次安装
+第一次安装ss服务端时，需要安装相关的依赖包、配置防火墙、开启BBR加速等操作。
+
+执行命令也很简单：
+```bash
+ssctl server
+```
+
+
 
 ## proxy/install_ss.sh自动安装GoLang版本
 > 本脚本采用的是[GoLang版本](https://github.com/shadowsocks/go-shadowsocks2/releases)，支持**AEAD加密方式**。
